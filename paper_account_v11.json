@@ -5812,10 +5812,10 @@
   "last_review_date": "20261201",
   "market": {
     "date": "20261202",
-    "close": 4076.0921,
-    "ma20": 4017.74599,
+    "close": 4076.09,
+    "ma20": 4017.745885,
     "market_up": true,
-    "source": "miana_tushare"
+    "source": "eastmoney"
   },
   "position_sizing": "单笔20%，最多5笔，单日最多3笔",
   "costs": {
@@ -6606,17 +6606,17 @@
     "limit_down": 16,
     "market": {
       "date": "20261202",
-      "close": 4076.0921,
-      "ma20": 4017.74599,
+      "close": 4076.09,
+      "ma20": 4017.745885,
       "market_up": true,
-      "source": "miana_tushare"
+      "source": "eastmoney"
     },
     "sources": {
       "trade_cal": {
         "20261203": "cache"
       },
       "index_daily": {
-        "20261202": "miana_tushare"
+        "20261202": "eastmoney"
       },
       "limit_list": {
         "20261202": "eastmoney,miana_tushare",
@@ -6714,7 +6714,7 @@
         "20261203": "cache"
       },
       "index_daily": {
-        "20261202": "miana_tushare"
+        "20261202": "eastmoney"
       },
       "limit_list": {
         "20261202": "eastmoney,miana_tushare",
