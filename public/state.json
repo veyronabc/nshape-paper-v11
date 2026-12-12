@@ -14,7 +14,7 @@
       "entry_price": 25.616100000000003,
       "shares": 809.4828135515389,
       "cost": 20762.74923072786,
-      "status": "待收盘确认",
+      "status": "T+2待卖",
       "pending_t1_open": false,
       "pending_t2_close": true
     }
@@ -3184,6 +3184,30 @@
         },
         "fallbacks": []
       }
+    },
+    {
+      "date": "20261211",
+      "equity": 104024.6966220318,
+      "cash": 83050.99692291142,
+      "positions": 1,
+      "sells": 0,
+      "realized_pnl": 0,
+      "day_pnl": 210.95046839251881,
+      "total_return": 0.04024696622031798,
+      "data_sources": {
+        "sources": {
+          "trade_cal": {
+            "20261211": "cache"
+          },
+          "daily": {
+            "20261211": "miana_tushare"
+          },
+          "limit_list": {
+            "20261211": "miana_tushare"
+          }
+        },
+        "fallbacks": []
+      }
     }
   ],
   "equity_curve": [
@@ -3306,11 +3330,15 @@
     {
       "date": "20261204",
       "equity": 103813.74615363928
+    },
+    {
+      "date": "20261211",
+      "equity": 104024.6966220318
     }
   ],
   "last_preopen_date": "20261211",
   "last_buy_date": "20261211",
-  "last_review_date": "20261204",
+  "last_review_date": "20261211",
   "market": {
     "date": "20261210",
     "close": 4016.9479,
@@ -3669,8 +3697,11 @@
       "trade_cal": {
         "20261211": "cache"
       },
-      "minutes": {
-        "20261211:003029.SZ": "miana_tushare"
+      "daily": {
+        "20261211": "miana_tushare"
+      },
+      "limit_list": {
+        "20261211": "miana_tushare"
       }
     },
     "fallbacks": []
