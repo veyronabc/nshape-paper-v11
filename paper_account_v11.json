@@ -2057,6 +2057,30 @@
         },
         "fallbacks": []
       }
+    },
+    {
+      "date": "20261214",
+      "equity": 102697.14480780727,
+      "cash": 83050.99692291142,
+      "positions": 1,
+      "sells": 0,
+      "realized_pnl": 0,
+      "day_pnl": -1327.5518142245273,
+      "total_return": 0.026971448078072724,
+      "data_sources": {
+        "sources": {
+          "trade_cal": {
+            "20261214": "miana_tushare"
+          },
+          "daily": {
+            "20261214": "miana_tushare"
+          },
+          "limit_list": {
+            "20261214": "miana_tushare"
+          }
+        },
+        "fallbacks": []
+      }
     }
   ],
   "equity_curve": [
@@ -2183,11 +2207,15 @@
     {
       "date": "20261211",
       "equity": 104024.6966220318
+    },
+    {
+      "date": "20261214",
+      "equity": 102697.14480780727
     }
   ],
   "last_preopen_date": "20261215",
   "last_buy_date": "20261215",
-  "last_review_date": "20261211",
+  "last_review_date": "20261214",
   "market": {
     "date": "20261214",
     "close": 3998.25,
@@ -2495,7 +2523,13 @@
   "data_sources": {
     "sources": {
       "trade_cal": {
-        "20261215": "cache"
+        "20261214": "miana_tushare"
+      },
+      "daily": {
+        "20261214": "miana_tushare"
+      },
+      "limit_list": {
+        "20261214": "miana_tushare"
       }
     },
     "fallbacks": []
