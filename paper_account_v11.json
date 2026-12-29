@@ -2005,6 +2005,30 @@
         },
         "fallbacks": []
       }
+    },
+    {
+      "date": "20261229",
+      "equity": 100876.8891368724,
+      "cash": 100876.8891368724,
+      "positions": 0,
+      "sells": 0,
+      "realized_pnl": 0,
+      "day_pnl": 0.0,
+      "total_return": 0.008768891368724052,
+      "data_sources": {
+        "sources": {
+          "trade_cal": {
+            "20261229": "cache"
+          },
+          "daily": {
+            "20261229": "miana_tushare"
+          },
+          "limit_list": {
+            "20261229": "eastmoney"
+          }
+        },
+        "fallbacks": []
+      }
     }
   ],
   "equity_curve": [
@@ -2159,11 +2183,15 @@
     {
       "date": "20261225",
       "equity": 100876.8891368724
+    },
+    {
+      "date": "20261229",
+      "equity": 100876.8891368724
     }
   ],
   "last_preopen_date": "20261229",
   "last_buy_date": "20261229",
-  "last_review_date": "20261225",
+  "last_review_date": "20261229",
   "market": {
     "date": "20261228",
     "close": 3899.9587,
@@ -2439,6 +2467,12 @@
     "sources": {
       "trade_cal": {
         "20261229": "cache"
+      },
+      "daily": {
+        "20261229": "miana_tushare"
+      },
+      "limit_list": {
+        "20261229": "eastmoney"
       }
     },
     "fallbacks": []
